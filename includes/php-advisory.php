@@ -5,10 +5,11 @@ defined('ABSPATH') || die();
 function gf_paystack_php_fixed_versions()
 {
     return array(
-        '8.2' => '8.2.35',
-        '8.3' => '8.3.36',
-        '8.4' => '8.4.27',
-        '8.5' => '8.5.12',
+        '8.2' => '8.2.37',
+        '8.3' => '8.3.38',
+        '8.4' => '8.4.29',
+        '8.5' => '8.5.14',
+        '8.6' => '8.6.1',
     );
 }
 
@@ -48,7 +49,7 @@ function gf_paystack_php_advisory_notice($version = '')
     }
 
     $message = sprintf(
-        esc_html__('Paystack Add-On for Gravity Forms: this site runs PHP %1$s, which may be affected by critical PHP security vulnerabilities (CVE-2026-109618, CVE-2026-109619). Ask your host to upgrade to PHP %2$s or later.', 'gravityformspaystack'),
+        esc_html__('Paystack Add-On for Gravity Forms: this site runs PHP %1$s, which is missing critical PHP security fixes released on 17 December 2026 (including CVE-2026-151113 and CVE-2026-151070). Ask your host to upgrade to PHP %2$s or later.', 'gravityformspaystack'),
         esc_html($version),
         esc_html(implode(', ', gf_paystack_php_fixed_versions()))
     );
